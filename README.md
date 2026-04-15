@@ -15,22 +15,21 @@
 <details open>
   <summary><h2>📘 Featured Projects</h2></summary>
 
-  ### 🧪 Serie de aprendizaje — Astro
+  ### 🧪 Astro Foundation
 
-  Laboratorio público de fundamentos web. Cada repo es independiente y cubre un concepto específico antes de aplicarlo en proyectos reales.
+  Laboratorio público donde fijo los fundamentos de Astro antes de aplicarlos en proyectos reales.
 
-  | # | Repo | Foco | Status | Live |
-  |---|------|------|--------|------|
-  | **01** | [`01-astro-foundation`](https://github.com/ivermm-architect/01-astro-foundation) | Routing, layouts, View Transitions, tokens CSS, A11y, SEO | 🟢 Deploy | [🔗 Netlify](https://luminous-fox-31a0c4.netlify.app) |
-  | **02** | `02-astro-content` | Content Collections, Markdown tipado (Zod), RSS | ⚪ Próximo | — |
-  | **03** | `03-astro-islands` | Islas interactivas selectivas (React / Svelte) | ⚪ Planeado | — |
-  | **04** | `04-astro-ssr`     | SSR, endpoints, adapter Node / Vercel | ⚪ Planeado | — |
+  | Repo | Foco | Status | Live |
+  |------|------|--------|------|
+  | [`01-astro-foundation`](https://github.com/ivermm-architect/01-astro-foundation) | Routing, layouts, View Transitions, tokens CSS, A11y, SEO | 🟢 Deploy | [🔗 Netlify](https://luminous-fox-31a0c4.netlify.app) |
 
   <p align="left">
     <a href="https://github.com/ivermm-architect/01-astro-foundation">
       <img src="https://github-readme-stats.vercel.app/api/pin/?username=ivermm-architect&repo=01-astro-foundation&theme=react&bg_color=1F222E&title_color=F85D7F&hide_border=true&icon_color=F8D866" alt="01-astro-foundation">
     </a>
   </p>
+
+  <sub>📌 Más proyectos se irán añadiendo aquí según avance la serie.</sub>
 </details>
 
 <!-- 🛠️ HERRAMIENTAS Y TECNOLOGÍAS -->
